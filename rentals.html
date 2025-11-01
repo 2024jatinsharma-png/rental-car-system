@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Rentals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Manage Rentals</h2>
+
+  <form id="rentalForm">
+    <select id="selectCar" required></select>
+    <select id="selectCustomer" required></select>
+    <label>Start Date:</label><input type="date" id="startDate" required>
+    <label>End Date:</label><input type="date" id="endDate" required>
+    <button type="submit">Book Car</button>
+  </form>
+
+  <h3>Active Rentals</h3>
+  <table id="rentalTable"></table>
+
+  <script src="script.js"></script>
+</body>
+</html>
